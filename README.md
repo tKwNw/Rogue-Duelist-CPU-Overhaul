@@ -2,9 +2,36 @@
 
 Standalone CPU improvements for Yu-Gi-Oh! Rogue Duelist. For use with vanilla and third-party duelists. If you also use All-in-One, turn off its built-in CPU overhaul before enabling this version.
 
-## Install from a release
+[Download v1.1.14](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.14/Rogue_Duelist_Universal_CPU_Overhaul_1.1.14.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.14) · [VirusTotal ZIP report](https://www.virustotal.com/gui/file/e5d09cc61f18a9ebccb4d2600b59251c349b3889ecf3ba2f062a6fc1e85f5a7f/detection) · [Changelog](#changelog)
 
-Check [Releases](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases) for a published version first. The in-game link works once a stable release is available.
+Tested with Rogue Duelist 0.2.64.
+
+<details>
+<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.14.zip</summary>
+
+`e5d09cc61f18a9ebccb4d2600b59251c349b3889ecf3ba2f062a6fc1e85f5a7f`
+
+</details>
+
+## Which mod should I use?
+
+| Mod | When to use it |
+| --- | --- |
+| [All-in-One](https://github.com/tKwNw/Rogue-Duelist-All-In-One) | Add eras, campaign content, relics, shop settings and optional CPU improvements. |
+| [Universal CPU Overhaul](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul) | Change opponent decisions while keeping your current decks and card pool. |
+| [Automatic Card Compatibility](https://github.com/tKwNw/Rogue-Duelist-Card-Compatibility) | Resolve overlapping cards when running multiple supported mods. |
+
+## How it works
+
+Use this standalone version to change how vanilla and compatible custom opponents play without installing the era collection. It works with the cards already available to each duelist and respects custom controllers and CPU hints.
+
+- Plans summons and preserves materials for follow-up plays.
+- Weighs removal targets, defensive responses, battle outcomes and the risk of running out of cards.
+- Improves optional effect timing, revival choices and relic decisions.
+
+It does not edit deck lists or add new cards. All-in-One includes a CPU option, so most players only need one download.
+
+## Install from GitHub
 
 1. Back up your saves between runs.
 2. Open **Mods** and paste the repository address below.
@@ -22,3 +49,51 @@ For manual installation, download the mod ZIP attached to a release and open it 
 If you installed an older ZIP without GitHub updates, install the current release once using the steps above. In **Mods**, turn on **Update automatically** to opt in. The game may ask you to trust changed code again. Restart after updating.
 
 For Tag Duels, both players should use the same game version, mod versions, load order and options.
+
+## Changelog
+
+Release history from the bundled mod manifests, newest first within each mod.
+
+### Universal CPU Overhaul
+
+#### 1.1.14 · 2026-12-17
+
+- Install from the GitHub repository link once. You can then turn on automatic updates in Mods.
+
+#### 1.1.13 · 2026-12-16
+
+- Improved combo planning, material selection, optional effects, relic decisions and play against Maiden in Love. Uses cards already available in the duel.
+
+#### 1.1.12 · 2026-12-15
+
+- Prefer the Normal Summon option for Simoon and use an available Gale Special Summon before passing with Simoon.
+
+#### 1.1.11 · 2026-12-15
+
+- CPU Overhaul VII improves battle decisions, removal priorities and deck-out awareness.
+
+#### 1.1.10 · 2026-12-14
+
+- CPU Overhaul VI improves finishing plays, defensive reactions, summoning, revival, effect targeting and battle positions. Includes the Neos fixes.
+- Optional for vanilla and compatible third-party opponents. Keeps custom CPU controllers and card hints.
+
+#### 1.1.9 · 2026-12-14
+
+- CPU Overhaul V improves battle positioning, effect-based attacks and recognition of lethal counterdamage.
+- Yubel can stay in Attack Position or use Limit Reverse to evolve. Supported Superheavy Samurai can use DEF when attacking.
+- Works with vanilla and third-party opponents. Disable Optional Vanilla CPU or Universal CPU 1.1.6 first. Update Universal 1.1.7 or 1.1.8 in place.
+
+#### 1.1.8 · 2026-12-14
+
+- CPU Overhaul IV improves defensive responses, Timelord decisions, Fusion materials and recovery after repeated passes.
+- Works with vanilla and third-party opponents. Disable Optional Vanilla CPU or Universal CPU 1.1.6 first. Update Universal 1.1.7 in place.
+
+#### 1.1.7 · 2026-12-14
+
+- New package ID. Disable or remove Optional Vanilla CPU 1.1.5 or Universal CPU 1.1.6 before enabling this version.
+- Extends the optional vanilla CPU to custom opponents.
+- Supports reservations for mod authors, respects cpu.json instructions, and skips built-in era AI.
+
+#### 1.1.5 · 2026-12-14
+
+- Optional CPU Overhaul III for vanilla opponents. Works independently. No changes to decks or starting resources.
