@@ -1,6 +1,9 @@
 # Universal CPU Overhaul
 
-Standalone CPU improvements for Yu-Gi-Oh! Rogue Duelist. For use with vanilla and third-party duelists. If you also use All-in-One, turn off its built-in CPU overhaul before enabling this version.
+> [!WARNING]
+> **All-in-One includes Universal CPU Overhaul and enables it by default. Do not load both mods together.** If you use All-in-One, disable the standalone CPU mod in Mods and restart the game.
+
+Standalone CPU improvements for Yu-Gi-Oh! Rogue Duelist. For use with vanilla and third-party duelists. Use this download only if you play without All-in-One.
 
 [Download v1.1.14](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.14/Rogue_Duelist_Universal_CPU_Overhaul_1.1.14.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.14) · [VirusTotal ZIP report](https://www.virustotal.com/gui/file/e5d09cc61f18a9ebccb4d2600b59251c349b3889ecf3ba2f062a6fc1e85f5a7f/detection) · [Changelog](#changelog)
 
@@ -18,7 +21,7 @@ Tested with Rogue Duelist 0.2.64.
 | Mod | When to use it |
 | --- | --- |
 | [All-in-One](https://github.com/tKwNw/Rogue-Duelist-All-In-One) | Add eras, campaign content, relics, shop settings and optional CPU improvements. |
-| [Universal CPU Overhaul](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul) | Change opponent decisions while keeping your current decks and card pool. |
+| [Universal CPU Overhaul](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul) | Improve opponent decisions when playing without All-in-One. |
 | [Automatic Card Compatibility](https://github.com/tKwNw/Rogue-Duelist-Card-Compatibility) | Resolve overlapping cards when running multiple supported mods. |
 
 ## How it works
@@ -29,7 +32,7 @@ Use this standalone version to change how vanilla and compatible custom opponent
 - Weighs removal targets, defensive responses, battle outcomes and the risk of running out of cards.
 - Improves optional effect timing, revival choices and relic decisions.
 
-It does not edit deck lists or add new cards. All-in-One includes a CPU option, so most players only need one download.
+It does not edit deck lists or add new cards. All-in-One players already have this feature.
 
 ## Install from GitHub
 
