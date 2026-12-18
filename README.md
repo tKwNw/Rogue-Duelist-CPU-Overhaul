@@ -5,14 +5,14 @@
 
 Standalone CPU improvements for Yu-Gi-Oh! Rogue Duelist. For use with vanilla and third-party duelists. Use this download only if you play without All-in-One.
 
-[Download v1.1.14](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.14/Rogue_Duelist_Universal_CPU_Overhaul_1.1.14.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.14) · [VirusTotal ZIP report](https://www.virustotal.com/gui/file/e5d09cc61f18a9ebccb4d2600b59251c349b3889ecf3ba2f062a6fc1e85f5a7f/detection) · [Changelog](#changelog)
+[Download v1.1.15](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.15/Rogue_Duelist_Universal_CPU_Overhaul_1.1.15.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.15) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/c6ddeca8562c68ed182d99f4c30ee8121bd4ed9d3afd4e57e1ffda774a72e64f/detection) · [Changelog](#changelog)
 
 Tested with Rogue Duelist 0.2.64.
 
 <details>
-<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.14.zip</summary>
+<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.15.zip</summary>
 
-`e5d09cc61f18a9ebccb4d2600b59251c349b3889ecf3ba2f062a6fc1e85f5a7f`
+`c6ddeca8562c68ed182d99f4c30ee8121bd4ed9d3afd4e57e1ffda774a72e64f`
 
 </details>
 
@@ -58,6 +58,12 @@ For Tag Duels, both players should use the same game version, mod versions, load
 Release history from the bundled mod manifests, newest first within each mod.
 
 ### Universal CPU Overhaul
+
+#### 1.1.15 · 2026-12-18
+
+- Improved defensive effect timing, threat recognition and combo sequencing to match All-in-One 2.1.5.
+- The CPU now considers protection effects such as Lyrilusc - Assembled Nightingale when facing lethal damage or threats to valuable monsters.
+- Improved target selection, combat decisions and combo sequencing for strategies including Infernity, Sunavalon, Tindangle, Timelord and Crystal Beast.
 
 #### 1.1.14 · 2026-12-17
 
