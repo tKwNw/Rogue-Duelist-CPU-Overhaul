@@ -5,14 +5,14 @@
 
 Standalone CPU improvements for Yu-Gi-Oh! Rogue Duelist. For use with vanilla and third-party duelists. Use this download only if you play without All-in-One.
 
-[Download v1.1.15](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.15/Rogue_Duelist_Universal_CPU_Overhaul_1.1.15.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.15) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/c6ddeca8562c68ed182d99f4c30ee8121bd4ed9d3afd4e57e1ffda774a72e64f/detection) · [Changelog](#changelog)
+[Download v1.1.16](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.16/Rogue_Duelist_Universal_CPU_Overhaul_1.1.16.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.16) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/c73496b5a8e4f3dcafcb7e8e0111f834c5099a3c4a455031556bd081684cc127/detection) · [Changelog](#changelog)
 
 Tested with Rogue Duelist 0.2.64.
 
 <details>
-<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.15.zip</summary>
+<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.16.zip</summary>
 
-`c6ddeca8562c68ed182d99f4c30ee8121bd4ed9d3afd4e57e1ffda774a72e64f`
+`c73496b5a8e4f3dcafcb7e8e0111f834c5099a3c4a455031556bd081684cc127`
 
 </details>
 
@@ -58,6 +58,11 @@ For Tag Duels, both players should use the same game version, mod versions, load
 Release history from the bundled mod manifests, newest first within each mod.
 
 ### Universal CPU Overhaul
+
+#### 1.1.16 · 2026-12-20
+
+- The CPU checks for an opposing target before using Predaplant Chimerafflesia’s banishing effect and prioritizes stronger opposing monsters.
+- The CPU avoids wasting Crystal Raigeki, Mektimed Blast and Infernity Break on Elemental HERO Wildheart or Tenkabito Shien while their Trap immunity is active. It can still target other vulnerable cards.
 
 #### 1.1.15 · 2026-12-18
 
