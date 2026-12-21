@@ -5,14 +5,14 @@
 
 Standalone CPU improvements for Yu-Gi-Oh! Rogue Duelist. For use with vanilla and third-party duelists. Use this download only if you play without All-in-One.
 
-[Download v1.1.16](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.16/Rogue_Duelist_Universal_CPU_Overhaul_1.1.16.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.16) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/c73496b5a8e4f3dcafcb7e8e0111f834c5099a3c4a455031556bd081684cc127/detection) · [Changelog](#changelog)
+[Download v1.1.17](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.17/Rogue_Duelist_Universal_CPU_Overhaul_1.1.17.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.17) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/9f8bd260d311b46188233d0f4a6fb17cda722233455614abd29a3d68d94f6132/detection) · [Changelog](#changelog)
 
-Tested with Rogue Duelist 0.2.64.
+Tested with Rogue Duelist 0.2.65.
 
 <details>
-<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.16.zip</summary>
+<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.17.zip</summary>
 
-`c73496b5a8e4f3dcafcb7e8e0111f834c5099a3c4a455031556bd081684cc127`
+`9f8bd260d311b46188233d0f4a6fb17cda722233455614abd29a3d68d94f6132`
 
 </details>
 
@@ -58,6 +58,14 @@ For Tag Duels, both players should use the same game version, mod versions, load
 Release history from the bundled mod manifests, newest first within each mod.
 
 ### Universal CPU Overhaul
+
+#### 1.1.17 · 2026-12-21
+
+- Fixed a CPU loop when Galaxy Trance summons Galaxy-Eyes Photon Dragon with its effects negated. Other available Chain choices remain selectable.
+- Improved Crystal Slipstream decisions when exchanging a weak Tuner can preserve a stronger Normal Summon.
+- Fixed Xyz Material selection and guarded against unsupported Chain queries during effect resolution.
+
+All-in-One already includes CPU improvements. Use this standalone mod if you play without All-in-One.
 
 #### 1.1.16 · 2026-12-20
 
