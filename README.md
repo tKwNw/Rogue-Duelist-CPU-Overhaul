@@ -5,14 +5,14 @@
 
 Standalone CPU improvements for Yu-Gi-Oh! Rogue Duelist. For use with vanilla and third-party duelists. Use this download only if you play without All-in-One.
 
-[Download v1.1.17](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.17/Rogue_Duelist_Universal_CPU_Overhaul_1.1.17.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.17) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/9f8bd260d311b46188233d0f4a6fb17cda722233455614abd29a3d68d94f6132/detection) · [Changelog](#changelog)
+[Download v1.1.18](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.18/Rogue_Duelist_Universal_CPU_Overhaul_1.1.18.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.18) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/240008e9dfd8597456f5e0cd95b097e47d29758be3c8fffb8bba91bae567fb3d/detection) · [Changelog](#changelog)
 
-Tested with Rogue Duelist 0.2.65.
+Tested with Rogue Duelist 0.2.66.
 
 <details>
-<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.17.zip</summary>
+<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.18.zip</summary>
 
-`9f8bd260d311b46188233d0f4a6fb17cda722233455614abd29a3d68d94f6132`
+`240008e9dfd8597456f5e0cd95b097e47d29758be3c8fffb8bba91bae567fb3d`
 
 </details>
 
@@ -58,6 +58,11 @@ For Tag Duels, both players should use the same game version, mod versions, load
 Release history from the bundled mod manifests, newest first within each mod.
 
 ### Universal CPU Overhaul
+
+#### 1.1.18 · 2026-12-22
+
+- Improved attack and battle position decisions when visible effects change ATK or DEF during combat.
+- The CPU now distinguishes damage prevention from protection against destruction and takes account of effects that block responses during battle.
 
 #### 1.1.17 · 2026-12-21
 
