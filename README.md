@@ -5,14 +5,16 @@
 
 Standalone CPU improvements for Yu-Gi-Oh! Rogue Duelist. For use with vanilla and third-party duelists. Use this download only if you play without All-in-One.
 
-[Download v1.1.18](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.18/Rogue_Duelist_Universal_CPU_Overhaul_1.1.18.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.18) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/240008e9dfd8597456f5e0cd95b097e47d29758be3c8fffb8bba91bae567fb3d/detection) · [Changelog](#changelog)
+**untested, might be scuffed**
 
-Tested with Rogue Duelist 0.2.66.
+[Download v1.1.19](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.19/Rogue_Duelist_Universal_CPU_Overhaul_1.1.19.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.19) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/0fd460cb3e3af4e5b7100abf937679f98a4f4f17cb049f694f6144f73dca9de8/detection) · [Changelog](#changelog)
+
+For Rogue Duelist 0.2.67.
 
 <details>
-<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.18.zip</summary>
+<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.19.zip</summary>
 
-`240008e9dfd8597456f5e0cd95b097e47d29758be3c8fffb8bba91bae567fb3d`
+`0fd460cb3e3af4e5b7100abf937679f98a4f4f17cb049f694f6144f73dca9de8`
 
 </details>
 
@@ -58,6 +60,12 @@ For Tag Duels, both players should use the same game version, mod versions, load
 Release history from the bundled mod manifests, newest first within each mod.
 
 ### Universal CPU Overhaul
+
+#### 1.1.19 · 2026-12-24
+
+untested, might be scuffed
+
+Restores CPU Overhaul on desktop and itch.io in Rogue Duelist 0.2.67. When possible, the CPU now Special Summons Superheavy Samurai Big Waraji from the hand instead of Normal Summoning or Setting it.
 
 #### 1.1.18 · 2026-12-22
 
