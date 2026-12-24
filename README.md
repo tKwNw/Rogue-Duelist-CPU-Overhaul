@@ -7,14 +7,14 @@ Standalone CPU improvements for Yu-Gi-Oh! Rogue Duelist. For use with vanilla an
 
 **untested, might be scuffed**
 
-[Download v1.1.19](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.19/Rogue_Duelist_Universal_CPU_Overhaul_1.1.19.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.19) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/0fd460cb3e3af4e5b7100abf937679f98a4f4f17cb049f694f6144f73dca9de8/detection) · [Changelog](#changelog)
+[Download v1.1.20](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.20/Rogue_Duelist_Universal_CPU_Overhaul_1.1.20.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.20) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/9e2374e0ec630fabfce969df0c93aad31fd78f0a5af4d87468c25b48f9db84f4/detection) · [Changelog](#changelog)
 
 For Rogue Duelist 0.2.67.
 
 <details>
-<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.19.zip</summary>
+<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.20.zip</summary>
 
-`0fd460cb3e3af4e5b7100abf937679f98a4f4f17cb049f694f6144f73dca9de8`
+`9e2374e0ec630fabfce969df0c93aad31fd78f0a5af4d87468c25b48f9db84f4`
 
 </details>
 
@@ -60,6 +60,12 @@ For Tag Duels, both players should use the same game version, mod versions, load
 Release history from the bundled mod manifests, newest first within each mod.
 
 ### Universal CPU Overhaul
+
+#### 1.1.20 · 2026-12-24
+
+untested, might be scuffed
+
+Fixes a startup error that prevented Universal CPU Overhaul from loading on Android in Rogue Duelist 0.2.67.
 
 #### 1.1.19 · 2026-12-24
 
