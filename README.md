@@ -5,16 +5,14 @@
 
 Standalone CPU improvements for Yu-Gi-Oh! Rogue Duelist. For use with vanilla and third-party duelists. Use this download only if you play without All-in-One.
 
-**untested, might be scuffed**
+[Download v1.1.21](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.21/Rogue_Duelist_Universal_CPU_Overhaul_1.1.21.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.21) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/f1d7f6683285958d093cd36f16a5cb03b760468aefc4387bc1563782b0eef56a/detection) · [Changelog](#changelog)
 
-[Download v1.1.20](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.20/Rogue_Duelist_Universal_CPU_Overhaul_1.1.20.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.20) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/9e2374e0ec630fabfce969df0c93aad31fd78f0a5af4d87468c25b48f9db84f4/detection) · [Changelog](#changelog)
-
-For Rogue Duelist 0.2.67.
+For Rogue Duelist 0.2.68.
 
 <details>
-<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.20.zip</summary>
+<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.21.zip</summary>
 
-`9e2374e0ec630fabfce969df0c93aad31fd78f0a5af4d87468c25b48f9db84f4`
+`f1d7f6683285958d093cd36f16a5cb03b760468aefc4387bc1563782b0eef56a`
 
 </details>
 
@@ -60,6 +58,10 @@ For Tag Duels, both players should use the same game version, mod versions, load
 Release history from the bundled mod manifests, newest first within each mod.
 
 ### Universal CPU Overhaul
+
+#### 1.1.21 · 2026-12-26
+
+- The CPU now uses Splash Mage’s revival effect before a Link Summon when possible and avoids using Perfectron Hydradrive Dragon as material for weaker Link Monsters.
 
 #### 1.1.20 · 2026-12-24
 
