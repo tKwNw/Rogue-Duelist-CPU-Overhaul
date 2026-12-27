@@ -5,14 +5,14 @@
 
 Standalone CPU improvements for Yu-Gi-Oh! Rogue Duelist. For use with vanilla and third-party duelists. Use this download only if you play without All-in-One.
 
-[Download v1.1.21](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.21/Rogue_Duelist_Universal_CPU_Overhaul_1.1.21.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.21) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/f1d7f6683285958d093cd36f16a5cb03b760468aefc4387bc1563782b0eef56a/detection) · [Changelog](#changelog)
+[Download v1.1.22](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.22/Rogue_Duelist_Universal_CPU_Overhaul_1.1.22.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.22) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/4661f6ec981a8b409f80c42c7d3858586cf50efdf46331a186fff8de1c7be432/detection) · [Changelog](#changelog)
 
 For Rogue Duelist 0.2.68.
 
 <details>
-<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.21.zip</summary>
+<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.22.zip</summary>
 
-`f1d7f6683285958d093cd36f16a5cb03b760468aefc4387bc1563782b0eef56a`
+`4661f6ec981a8b409f80c42c7d3858586cf50efdf46331a186fff8de1c7be432`
 
 </details>
 
@@ -58,6 +58,11 @@ For Tag Duels, both players should use the same game version, mod versions, load
 Release history from the bundled mod manifests, newest first within each mod.
 
 ### Universal CPU Overhaul
+
+#### 1.1.22 · 2026-12-26
+
+- The CPU is more likely to Set a weak monster or choose Defense Position when a stronger attacker threatens it. It still considers attacks, effects and summon combos.
+- The CPU makes better use of Xyz Summons, monster effects and Spells before ending its turn with a vulnerable monster in Attack Position.
 
 #### 1.1.21 · 2026-12-26
 
