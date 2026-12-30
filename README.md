@@ -5,14 +5,14 @@
 
 Standalone CPU improvements for Yu-Gi-Oh! Rogue Duelist. For use with vanilla and third-party duelists. Use this download only if you play without All-in-One.
 
-[Download v1.1.22](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.22/Rogue_Duelist_Universal_CPU_Overhaul_1.1.22.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.22) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/4661f6ec981a8b409f80c42c7d3858586cf50efdf46331a186fff8de1c7be432/detection) · [Changelog](#changelog)
+[Download v1.1.23](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.23/Rogue_Duelist_Universal_CPU_Overhaul_1.1.23.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.23) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/d26534c9736218c5c9499c298722ca20820700c7541663fbe2a913fab0d957e8/detection) · [Changelog](#changelog)
 
 For Rogue Duelist 0.2.68.
 
 <details>
-<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.22.zip</summary>
+<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.23.zip</summary>
 
-`4661f6ec981a8b409f80c42c7d3858586cf50efdf46331a186fff8de1c7be432`
+`d26534c9736218c5c9499c298722ca20820700c7541663fbe2a913fab0d957e8`
 
 </details>
 
@@ -58,6 +58,11 @@ For Tag Duels, both players should use the same game version, mod versions, load
 Release history from the bundled mod manifests, newest first within each mod.
 
 ### Universal CPU Overhaul
+
+#### 1.1.23 · 2026-12-30
+
+- The CPU avoids lethal reflected damage and looks for safer attacks against face-up defenders.
+- Battle decisions now account for column bonuses, battle protection and the ATK bonus Dragoncaller Magician grants to a summoned monster.
 
 #### 1.1.22 · 2026-12-26
 
