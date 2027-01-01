@@ -1,18 +1,18 @@
 # Universal CPU Overhaul
 
 > [!WARNING]
-> **All-in-One includes Universal CPU Overhaul and enables it by default. Do not load both mods together.** If you use All-in-One, disable the standalone CPU mod in Mods and restart the game.
+> **Rogue Duelist Expanded includes Universal CPU Overhaul and enables it by default. Do not load both mods together.** If you use Rogue Duelist Expanded, disable the standalone CPU mod in Mods and restart the game.
 
-Standalone CPU improvements for Yu-Gi-Oh! Rogue Duelist. For use with vanilla and third-party duelists. Use this download only if you play without All-in-One.
+Standalone CPU improvements for Yu-Gi-Oh! Rogue Duelist. For use with vanilla and third-party duelists. Use this download only if you play without Rogue Duelist Expanded.
 
-[Download v1.1.23](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.23/Rogue_Duelist_Universal_CPU_Overhaul_1.1.23.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.23) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/d26534c9736218c5c9499c298722ca20820700c7541663fbe2a913fab0d957e8/detection) · [Changelog](#changelog)
+[Download v1.1.24](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.24/Rogue_Duelist_Universal_CPU_Overhaul_1.1.24.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.24) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/cdd05acdebeb95759a7bd28464337b8b78f3da34dc213baaa7f6c5f94db40cbf/detection) · [Changelog](#changelog)
 
 For Rogue Duelist 0.2.68.
 
 <details>
-<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.23.zip</summary>
+<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.24.zip</summary>
 
-`d26534c9736218c5c9499c298722ca20820700c7541663fbe2a913fab0d957e8`
+`cdd05acdebeb95759a7bd28464337b8b78f3da34dc213baaa7f6c5f94db40cbf`
 
 </details>
 
@@ -20,8 +20,8 @@ For Rogue Duelist 0.2.68.
 
 | Mod | When to use it |
 | --- | --- |
-| [All-in-One](https://github.com/tKwNw/Rogue-Duelist-All-In-One) | Add eras, campaign content, relics, shop settings and optional CPU improvements. |
-| [Universal CPU Overhaul](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul) | Improve opponent decisions when playing without All-in-One. |
+| [Rogue Duelist Expanded](https://github.com/tKwNw/Rogue-Duelist-Expanded) | Add eras, campaign content, relics, shop settings and optional CPU improvements. |
+| [Universal CPU Overhaul](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul) | Improve opponent decisions when playing without Rogue Duelist Expanded. |
 | [Ultimate Mod Compatibility](https://github.com/tKwNw/Rogue-Duelist-Ultimate-Mod-Compatibility) | Review conflicts, choose priorities and manage mod load order. |
 
 ## How it works
@@ -32,7 +32,7 @@ Use this standalone version to change how vanilla and compatible custom opponent
 - Weighs removal targets, defensive responses, battle outcomes and the risk of running out of cards.
 - Improves optional effect timing, revival choices and relic decisions.
 
-It does not edit deck lists or add new cards. All-in-One players already have this feature.
+It does not edit deck lists or add new cards. Rogue Duelist Expanded players already have this feature.
 
 ## Install from GitHub
 
@@ -58,6 +58,11 @@ For Tag Duels, both players should use the same game version, mod versions, load
 Release history from the bundled mod manifests, newest first within each mod.
 
 ### Universal CPU Overhaul
+
+#### 1.1.24 · 2027-01-01
+
+- The CPU makes better use of relics, combos and Pendulum Summons when it plays your deck. It also avoids spending your last LP to activate a Spell under Spell Jammer.
+- Fixed endless dice rolls and coin tosses with Divine Gambler on both CPU sides. The CPU also handles forced placements in an Extra Monster Zone.
 
 #### 1.1.23 · 2026-12-30
 
