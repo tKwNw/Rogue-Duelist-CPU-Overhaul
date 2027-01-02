@@ -5,14 +5,14 @@
 
 Standalone CPU improvements for Yu-Gi-Oh! Rogue Duelist. For use with vanilla and third-party duelists. Use this download only if you play without Rogue Duelist Expanded.
 
-[Download v1.1.24](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.24/Rogue_Duelist_Universal_CPU_Overhaul_1.1.24.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.24) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/cdd05acdebeb95759a7bd28464337b8b78f3da34dc213baaa7f6c5f94db40cbf/detection) · [Changelog](#changelog)
+[Download v1.1.25](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.25/Rogue_Duelist_Universal_CPU_Overhaul_1.1.25.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.25) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/6813e86fa1e0d8526cdea215b9978df0ec7e86b4dc190d2c894cbb9de6408790/detection) · [Changelog](#changelog)
 
-For Rogue Duelist 0.2.68.
+For Rogue Duelist 0.2.74.
 
 <details>
-<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.24.zip</summary>
+<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.25.zip</summary>
 
-`cdd05acdebeb95759a7bd28464337b8b78f3da34dc213baaa7f6c5f94db40cbf`
+`6813e86fa1e0d8526cdea215b9978df0ec7e86b4dc190d2c894cbb9de6408790`
 
 </details>
 
@@ -58,6 +58,11 @@ For Tag Duels, both players should use the same game version, mod versions, load
 Release history from the bundled mod manifests, newest first within each mod.
 
 ### Universal CPU Overhaul
+
+#### 1.1.25 · 2027-01-01
+
+- Millennium Puzzlebox now plans each duel around your current Main and Extra Decks, including cards acquired during a run.
+- Improved Pendulum Summoning for both CPUs. Millennium Puzzlebox uses removal Spells more effectively and avoids futile direct attacks against Tornado Wall.
 
 #### 1.1.24 · 2027-01-01
 
