@@ -5,14 +5,14 @@
 
 Standalone CPU improvements for Yu-Gi-Oh! Rogue Duelist. For use with vanilla and third-party duelists. Use this download only if you play without Rogue Duelist Expanded.
 
-[Download v1.1.25](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.25/Rogue_Duelist_Universal_CPU_Overhaul_1.1.25.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.25) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/6813e86fa1e0d8526cdea215b9978df0ec7e86b4dc190d2c894cbb9de6408790/detection) · [Changelog](#changelog)
+[Download v1.1.26](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/download/v1.1.26/Rogue_Duelist_Universal_CPU_Overhaul_1.1.26.zip) · [Release notes](https://github.com/tKwNw/Rogue-Duelist-CPU-Overhaul/releases/tag/v1.1.26) · [VirusTotal hash lookup](https://www.virustotal.com/gui/file/17641d034a1a4235dafc2b26a22f4d17e906b6e5f04e5824d891c49442261d7c/detection) · [Changelog](#changelog)
 
-For Rogue Duelist 0.2.74.
+For Rogue Duelist 0.2.75.
 
 <details>
-<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.25.zip</summary>
+<summary>SHA-256 for Rogue_Duelist_Universal_CPU_Overhaul_1.1.26.zip</summary>
 
-`6813e86fa1e0d8526cdea215b9978df0ec7e86b4dc190d2c894cbb9de6408790`
+`17641d034a1a4235dafc2b26a22f4d17e906b6e5f04e5824d891c49442261d7c`
 
 </details>
 
@@ -58,6 +58,11 @@ For Tag Duels, both players should use the same game version, mod versions, load
 Release history from the bundled mod manifests, newest first within each mod.
 
 ### Universal CPU Overhaul
+
+#### 1.1.26 · 2027-01-02
+
+- The CPU saves direct attacks for monsters that can deal battle damage and makes better use of combat relics.
+- The CPU now plans Gimmick Puppet Xyz Summons, chooses better Frog plays and uses the new ZEXAL relics.
 
 #### 1.1.25 · 2027-01-01
 
